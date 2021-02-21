@@ -17,3 +17,7 @@ This project’s website is http://reportengine.sourceforge.net[here].
 = Limitations
 
 Katechaki does not have a chart component (but I strongly encourage you to create a report component for charts)
+
+= Why Katechaki?
+
+Well, the former reportengine.sourceforge.net has been revived while I was staying in Athens – Katechaki neighborhood.
