@@ -34,7 +34,7 @@ Table : a report with 4 components (a title, a table, an empty line and a paragr
 
 Each report component has an input (with the exception of the empty line) and uses the output of the report to display itself:
 
-image:extracted-media/media/image1.png[image,width=470,height=395]
+image:images/image1.png[image,width=470,height=395]
 
 Now, let’s discuss the report output (the other mandatory setting of a report)…
 
